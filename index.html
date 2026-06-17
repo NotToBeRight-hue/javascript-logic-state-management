@@ -1,0 +1,103 @@
+<section class="task-form">
+
+    <label for="taskTitle">
+        Task Title
+    </label>
+
+    <input
+        type="text"
+        id="taskTitle"
+        placeholder="Enter Task Title"
+    >
+
+    <label for="taskPriority">
+        Priority
+    </label>
+
+    <select id="taskPriority">
+
+        <option value="">
+            Select Priority
+        </option>
+
+        <option value="low">
+            Low
+        </option>
+
+        <option value="medium">
+            Medium
+        </option>
+
+        <option value="high">
+            High
+        </option>
+
+    </select>
+
+    <label for="taskDeadline">
+        Deadline
+    </label>
+
+    <input
+        type="datetime-local"
+        id="taskDeadline"
+    >
+
+    <label for="taskNotes">
+        Notes
+    </label>
+
+    <textarea
+        id="taskNotes"
+        placeholder="Add notes (optional)"
+    ></textarea>
+
+    <button id="addTaskBtn">
+         Add Task
+    </button>
+
+</section>
+
+<section class="filters">
+
+    <button id="allFilter">
+        All
+    </button>
+
+    <button id="activeFilter">
+        Active
+    </button>
+
+    <button id="completedFilter">
+        Completed
+    </button>
+
+</section>
+
+<section class="stats">
+
+    <p>
+        Total:
+        <span id="totalTasks">0</span>
+    </p>
+
+    <p>
+        Active:
+        <span id="activeTasks">0</span>
+    </p>
+
+    <p>
+        Completed:
+        <span id="completedTasks">0</span>
+    </p>
+
+</section>
+
+<section class="tasks">
+
+    <ul id="taskList">
+
+    </ul>
+
+</section>
+<script src="script.js"></script>
