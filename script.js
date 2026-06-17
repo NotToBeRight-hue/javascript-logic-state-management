@@ -40,6 +40,7 @@ const task = {
 };
 
 tasks.push(task);
+renderTasks();
 
 console.log(tasks);
 
@@ -51,3 +52,57 @@ taskNotes.value = "";
 alert("Task Added Successfully");
 
 }
+function renderTasks() {
+taskList.innerHTML = "";
+
+tasks.forEach(function(task, index) {
+
+    const li = document.createElement("li");
+
+    li.innerHTML = `
+        <h3>
+        ${task.completed ? "✓ " : ""}
+        ${task.title}
+        </h3>
+
+        <p>Priority: ${task.priority}</p>
+
+        <p>Deadline: ${task.deadline}</p>
+
+        <p>Notes: ${task.notes || "No Notes"}</p>
+
+        <button onclick="deleteTask(${index})">
+            Delete
+        </button>
+    
+
+    taskList.appendChild(li);
+
+});
+
+
+}
+function deleteTask(index) {
+
+    tasks.splice(index, 1);
+
+    renderTasks();
+
+}
+<button onclick="toggleTask(${index})">
+    Complete
+</button>   
+function toggleTask(index) {
+    function toggleTask(index) {
+
+    tasks[index].completed =
+        !tasks[index].completed;
+
+    renderTasks();
+}
+
+}
+
+const li = document.createElement("li");
+li.textContent = task.title;
+taskList.appendChild(li);
