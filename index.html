@@ -1,3 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <div class="1">  
+
+<section class="theme-controls" aria-label="Theme options">
+
+    <button id="subtleThemeBtn" type="button">
+        Subtle
+    </button>
+
+    <button id="darkThemeBtn" type="button">
+        Dark
+    </button>
+
+</section>
+
+<div id="notification" class="notification" role="status" aria-live="polite"></div>
+    
 <section class="task-form">
 
     <label for="taskTitle">
@@ -10,9 +36,13 @@
         placeholder="Enter Task Title"
     >
 
+    <br>
+
     <label for="taskPriority">
         Priority
     </label>
+
+
 
     <select id="taskPriority">
 
@@ -33,6 +63,7 @@
         </option>
 
     </select>
+<br>
 
     <label for="taskDeadline">
         Deadline
@@ -42,6 +73,8 @@
         type="datetime-local"
         id="taskDeadline"
     >
+    <br>
+
 
     <label for="taskNotes">
         Notes
@@ -51,11 +84,13 @@
         id="taskNotes"
         placeholder="Add notes (optional)"
     ></textarea>
+    <br>
 
     <button id="addTaskBtn">
          Add Task
     </button>
 
+    
 </section>
 
 <section class="filters">
@@ -100,4 +135,51 @@
     </ul>
 
 </section>
+</div> 
+
+<section id="editModal" class="modal-overlay" aria-labelledby="editModalTitle" aria-hidden="true">
+
+    <div class="modal">
+
+        <h2 id="editModalTitle">
+            Edit Task
+        </h2>
+
+        <label for="editTaskTitle">
+            Task Title
+        </label>
+
+        <input
+            type="text"
+            id="editTaskTitle"
+            placeholder="Update task title"
+        >
+
+        <label for="editTaskNotes">
+            Notes
+        </label>
+
+        <textarea
+            id="editTaskNotes"
+            placeholder="Update notes"
+        ></textarea>
+
+        <div class="modal-actions">
+
+            <button id="cancelEditBtn" type="button">
+                Cancel
+            </button>
+
+            <button id="saveEditBtn" type="button">
+                Save Changes
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
 <script src="script.js"></script>
+</body>
+</html>
